@@ -1,0 +1,31 @@
+product_id,product_name,category,supplier,unit_cost,unit_price,stock_qty,reorder_level,expiry_date,shelf_life_days,status
+SKU0001,Premium Basmati Rice 5kg,Grains,Supplier 1,360,449,54,18,2027-04-17,150,Active
+SKU0002,Whole Wheat Atta 5kg,Grains,Supplier 2,175,229,22,12,2026-12-17,90,Active
+SKU0003,Fresh Milk 1L,Dairy,Supplier 3,43,58,18,24,2027-02-24,5,Active
+SKU0004,Farm Curd 500g,Dairy,Supplier 4,26,36,20,16,2027-04-30,6,Active
+SKU0005,Cheddar Cheese 200g,Dairy,Supplier 5,88,119,25,10,2027-05-02,30,Active
+SKU0006,White Bread 400g,Bakery,Supplier 6,30,42,12,14,2027-02-09,4,Active
+SKU0007,Brown Bread 400g,Bakery,Supplier 7,38,52,15,10,2026-12-20,5,Active
+SKU0008,Farm Eggs 12 Pack,Dairy,Supplier 8,70,92,40,12,2027-04-07,18,Active
+SKU0009,Sunflower Oil 1L,Oils,Supplier 1,112,145,45,14,2027-02-24,150,Active
+SKU0010,Refined Sugar 1kg,Essentials,Supplier 2,38,49,70,20,2027-03-08,180,Active
+SKU0011,Toor Dal 1kg,Pulses,Supplier 3,98,129,28,12,2027-03-14,240,Active
+SKU0012,Chana Dal 1kg,Pulses,Supplier 4,82,108,32,12,2026-12-02,240,Active
+SKU0013,Red Apples 1kg,Produce,Supplier 5,105,155,35,12,2026-12-06,7,Active
+SKU0014,Fresh Bananas 1kg,Produce,Supplier 6,28,48,12,15,2026-12-24,4,Active
+SKU0015,Potatoes 1kg,Produce,Supplier 7,22,35,75,24,2027-03-21,10,Active
+SKU0016,Tomatoes 1kg,Produce,Supplier 8,25,42,16,18,2027-05-13,5,Active
+SKU0017,Ground Coffee 200g,Beverages,Supplier 1,138,189,26,9,2027-01-24,300,Active
+SKU0018,Premium Tea 250g,Beverages,Supplier 2,88,119,33,10,2027-02-25,300,Active
+SKU0019,Orange Juice 1L,Beverages,Supplier 3,72,99,21,10,2026-12-19,45,Active
+SKU0020,Dishwashing Liquid 500ml,Household,Supplier 4,48,69,45,12,2027-04-04,500,Active
+SKU0021,Laundry Detergent 1kg,Household,Supplier 5,95,129,27,10,2027-02-20,600,Active
+SKU0022,Family Biscuits Pack,Snacks,Supplier 6,24,35,66,20,2027-05-02,240,Active
+SKU0023,Potato Chips 50g,Snacks,Supplier 7,18,29,48,16,2027-04-15,180,Active
+SKU0024,Dark Chocolate Bar,Snacks,Supplier 8,22,35,39,14,2027-03-15,240,Active
+SKU0025,Frozen Green Peas 500g,Frozen,Supplier 1,62,85,18,8,2027-01-18,180,Active
+SKU0026,Vanilla Ice Cream 1L,Frozen,Supplier 2,145,189,12,8,2027-03-22,60,Active
+SKU0027,Bottled Water 1L,Beverages,Supplier 3,9,15,110,35,2027-01-10,365,Active
+SKU0028,Instant Noodles 70g,Snacks,Supplier 4,11,18,95,30,2027-01-23,240,Active
+SKU0029,Peanut Butter 340g,Spreads,Supplier 5,105,145,20,8,2027-03-19,180,Active
+SKU0030,Mixed Nuts 200g,Snacks,Supplier 6,125,169,18,8,2027-03-12,180,Active

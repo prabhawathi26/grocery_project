@@ -1,0 +1,18 @@
+{
+  "product": "Grocery Intelligence",
+  "edition": "3.0",
+  "created": "2026-12-03",
+  "synthetic_products": 30,
+  "synthetic_sales_rows": 10109,
+  "sales_coverage_days": 365,
+  "database": "SQLite created and seeded on first run",
+  "forecasting": "Random Forest with chronological 28-day holdout",
+  "visuals": "Plotly interactive 3D scatter and 2D charts",
+  "notice": "Synthetic data; not production-validated",
+  "release_checks": {
+    "python_syntax": "pass",
+    "pytest": "5 passed",
+    "zip_integrity": "verified",
+    "streamlit_ui_runtime": "not run; streamlit unavailable in generator environment"
+  }
+}
